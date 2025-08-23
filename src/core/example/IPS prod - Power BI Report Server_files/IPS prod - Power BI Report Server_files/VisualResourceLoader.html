@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)http://192.168.18.49:1234/powerbi/sandbox/VisualResourceLoader.htm -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Sandbox Resource Loader</title>
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+</head>
+
+<body>
+    <script>
+        var powerbi = {
+            common: {}
+        };
+    </script>
+    <script type="text/javascript" src="./globalize.js.download"></script>
+    <script type="text/javascript" src="./globalize.cultures.js.download"></script>
+    <script type="text/javascript" src="./jQuery.js.download"></script>
+    <script>
+        if (!window.define) { window.define = function () { } }
+    </script>
+    <script>
+        powerbi.common.localizedStrings = '';
+    </script>
+    <script type="text/javascript" src="./visualSandbox.externals.js.download"></script>
+    <script type="text/javascript" src="./customVisualsHost.js.download"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            powerbi.visualSandbox.createResourceLoaderHost();
+        });
+    </script>
+
+</body></html>
