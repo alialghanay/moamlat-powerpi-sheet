@@ -70,3 +70,5 @@ coverage.xml
 
 # Output of "pip freeze" (requirements file)
 pip-log.txt
+
+src/core/example/*
